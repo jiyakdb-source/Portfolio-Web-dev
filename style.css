@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #333;
+}
+
+/* Photo Box */
+.photo-box {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* important for round image */
+    font-weight: 600;
+    color: #555;
+}
+
+/* Image inside the round box */
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-left h2 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.hero-left span {
+    color: #6A5ACD;
+}
+
+.hero-right .photo-box {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: #555;
+}
+
+section {
+    padding: 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #444;
+    text-align: center;
+}
+
+/* ===== Cards with Hover Effects ===== */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.4s;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+/* Hover effects */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: #6A5ACD;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(106, 90, 205, 0.3);
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    margin-top: 40px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+}
